@@ -1,4 +1,3 @@
-
 ## Overview
 
 EduFund is a decentralized autonomous organization (DAO) for peer-funded education financing on the Stacks blockchain. The platform enables students to request loans for educational purposes while allowing community members to fund these loans and participate in governance decisions.
